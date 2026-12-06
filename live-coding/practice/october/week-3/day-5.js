@@ -28,3 +28,26 @@
 
 // const key = letters.join("");
 // console.log("Group key:", key); // "aet"
+
+
+
+/**
+ * @param {string} word
+ * @return {string}
+ */
+// function makeAnagramKey(word) {
+
+
+//     const letters = word.split('')
+
+//     const sortedLetters = letters.sort()
+
+//     const anagramKey = sortedLetters.join('')
+
+//     return anagramKey
+// }
+
+
+// const word = "tea";
+
+// console.log(makeAnagramKey(word));
