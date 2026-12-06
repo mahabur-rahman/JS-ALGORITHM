@@ -1951,7 +1951,9 @@ Example 2: Input: nums1 = [4,9,5], nums2 = [9,4,9,8,4]   Output: [9,4]
 
 ---
 
-## Day 19 · W3 D5 · শুক্র ২৩ অক্টো — Topic 13: Hashing ২ — Grouping · Top K ★ ⬜
+## Day 19 · W3 D5 · শুক্র ২৩ অক্টো — Topic 13: Hashing ২ — Grouping · Top K ★ 🟡 চলছে (৬ ডিসে; branch `october/week-3-day-5`)
+
+**পথ:** আগে Group key (sorted string ও character-count signature), তারপর frequency bucket। এরপর H5 Group Anagrams এবং H6 Top K Frequent Elements—প্রতিটির আগে সংশ্লিষ্ট concept, ছোট walkthrough, তারপর LeetCode-এর সম্পূর্ণ problem statement; solution আগে থেকে দেওয়া হবে না। H7 optional, আপাতত বাদ।
 
 **🧠 এই topic-এ কীভাবে ভাবব:**
 - **Grouping key ডিজাইন:** একই group-এর সবার জন্য **একই key** কীভাবে বানাব? (anagram → sorted শব্দ, বা ২৬-count-এর string)
@@ -2004,7 +2006,7 @@ Example 2: Input: nums = [1], k = 1             Output: [1]
 **🧠 ভাবনা (ভাঙতে শেখো):** ৩টা ছোট কাজ — গোনা → frequency অনুযায়ী সাজানো → বড় থেকে k-টা তোলা। কোন frequency সর্বোচ্চ কত হতে পারে? (n)
 **⏱️ লক্ষ্য:** Time O(n) · Space O(n)
 
-#### ○ H7 · 290. Word Pattern 🟢 ⬜
+#### ○ H7 · 290. Word Pattern 🟢 ⏭️ Optional বাদ (user preference)
 🔗 [LC 290](https://leetcode.com/problems/word-pattern/) (হুবহু)
 🌍 গোপন সংকেত — প্রতিটা চিহ্ন একটা নির্দিষ্ট শব্দ।
 **EN:** Given a `pattern` and a string `s`, find if `s` follows the same pattern (a bijection between letters and words). `"abba","dog cat cat dog"` → `true`; `"abba","dog cat cat fish"` → `false`; `"aaaa","dog cat cat dog"` → `false`.

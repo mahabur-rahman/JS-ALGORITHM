@@ -4,7 +4,7 @@
 
 ## Arrays (শেষ) · Objects · Hashing (Map & Set) ★★
 
-**Progress (২৬ নভে):** W3 D1–D4 সম্পন্ন। D1-এ LC 53/169, D2-তে LC 238, D3-তে LC 2631/819 submission confirmed। D4-এ Map API ও key আচরণ, custom Map Commands এবং complexity সম্পন্ন; আগে করা Set/frequency/Two Sum problem repeat হয়নি। পরের ধাপ W3 D5 — Hashing 2।
+**Progress (৬ ডিসে):** W3 D1–D4 সম্পন্ন; W3 D5 চলছে (branch `october/week-3-day-5`)। D5-এ sorted-letter group key concept ও ছোট coding prompt শুরু হয়েছে। এরপর frequency buckets, তারপর H5 Group Anagrams ও H6 Top K Frequent Elements; আগে করা exact problem repeat হবে না, H7 optional বাদ।
 
 **সপ্তাহের লক্ষ্য:**
 1. "আমি হাতে কী মনে রাখছিলাম?" → সেটাই variable — এই চিন্তা দিয়ে Kadane, Product Except Self-এর মতো classic problem নিজে বের করা।
@@ -116,7 +116,7 @@ console.log("toString" in {}, Object.hasOwn({}, "toString"));
 
 ---
 
-## Day 5 — শুক্র, ২৩ অক্টোবর — Hashing ২: Grouping · Top K ★
+## Day 5 — শুক্র, ২৩ অক্টোবর — Hashing ২: Grouping · Top K ★ (চলছে, ৬ ডিসে)
 
 **শিখবে:**
 - **Grouping key ডিজাইন:** একই group-এর সবার জন্য একই key কীভাবে বানাব? (anagram → sorted string, বা ২৬-count-এর string)

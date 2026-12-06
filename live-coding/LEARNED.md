@@ -4,7 +4,7 @@
 > Progress (কোথায় আছি, কত ★, re-solve-এর তারিখ) → `TRACKER.md`। এখানে শুধু **কী শিখলাম, কোন নিয়ম, কোন ফাঁদ**।
 > Re-solve বা interview-এর আগে শুধু এই file পড়লেই পুরো মনে পড়বে।
 
-**শেষ update:** ২৬ নভেম্বর ২০২৬ · W3 D4 সম্পন্ন; পরের ধাপ W3 D5
+**শেষ update:** ৬ ডিসেম্বর ২০২৬ · W3 D4 সম্পন্ন; W3 D5 চলছে
 
 ---
 
@@ -334,3 +334,9 @@ Hint লাগলে: `W1 D4 checkPassword — Hint 2` (একবারে এ�
 - **Custom `processCommands(commands)`:** `SET/GET/HAS/DELETE/SIZE`; Time O(q) average, Auxiliary Space O(k), Output Space O(r), মোট worst-case O(q)।
 - **No-repeat/optional:** Set unique/duplicate, LC 217, LC 349, Map frequency আগেই হয়েছে; পুনরায় নয়। H4 Jewels and Stones optional বাদ। Day 4 user নির্দেশে complete।
 - **পরের ধাপ:** W3 D5 — Topic 13 Hashing 2: Grouping · Top K।
+
+### Topic 13 — Hashing 2 · W3 D5 (চলছে, ৬ ডিসে)
+
+- **শেখার ক্রম:** P13.6 Group Key — sorted-string ও character-count signature; P13.7 Frequency Buckets — frequency-কে bucket index হিসেবে ব্যবহার।
+- **Practice:** H5 LC 49 Group Anagrams; H6 LC 347 Top K Frequent Elements (count + sort বনাম bucket, target O(n))। দুটোর আগে concept ও ছোট guided walkthrough, তারপর full LeetCode-format prompt; আগে solution দেওয়া হবে না।
+- **Optional বাদ:** H7 LC 290 Word Pattern। আগে সম্পন্ন exact problem পুনরায় নয়।
