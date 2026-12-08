@@ -17,7 +17,6 @@
 
 // Add your own practice code below after the concept walkthroughs.
 
-
 // const word = "tea";
 // const letters = word.split("");
 
@@ -29,14 +28,11 @@
 // const key = letters.join("");
 // console.log("Group key:", key); // "aet"
 
-
-
 /**
  * @param {string} word
  * @return {string}
  */
 // function makeAnagramKey(word) {
-
 
 //     const letters = word.split('')
 
@@ -47,7 +43,31 @@
 //     return anagramKey
 // }
 
-
 // const word = "tea";
 
 // console.log(makeAnagramKey(word));
+
+/**
+ * @param {Object<string, number>} frequencies
+ * @return {string[][]}
+ */
+function buildFrequencyBuckets(frequencies) {
+  const values = Object.values(frequencies);
+  const maxFrequency = Math.max(0, ...values);
+
+  const buckets = Array.from({ length: maxFrequency + 1 }, () => []);
+
+  for (const [item, frequency] of Object.entries(frequencies)) {
+    buckets[frequency].push(item);
+  }
+
+  return buckets;
+}
+
+const frequencies = {
+  apple: 3,
+  banana: 2,
+  pear: 1,
+};
+
+console.log(buildFrequencyBuckets(frequencies));
