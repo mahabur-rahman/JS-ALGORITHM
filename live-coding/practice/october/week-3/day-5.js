@@ -51,23 +51,48 @@
  * @param {Object<string, number>} frequencies
  * @return {string[][]}
  */
-function buildFrequencyBuckets(frequencies) {
-  const values = Object.values(frequencies);
-  const maxFrequency = Math.max(0, ...values);
+// function buildFrequencyBuckets(frequencies) {
+//   const values = Object.values(frequencies);
+//   const maxFrequency = Math.max(0, ...values);
 
-  const buckets = Array.from({ length: maxFrequency + 1 }, () => []);
+//   const buckets = Array.from({ length: maxFrequency + 1 }, () => []);
 
-  for (const [item, frequency] of Object.entries(frequencies)) {
-    buckets[frequency].push(item);
-  }
+//   for (const [item, frequency] of Object.entries(frequencies)) {
+//     buckets[frequency].push(item);
+//   }
 
-  return buckets;
-}
+//   return buckets;
+// }
 
-const frequencies = {
-  apple: 3,
-  banana: 2,
-  pear: 1,
-};
+// const frequencies = {
+//   apple: 3,
+//   banana: 2,
+//   pear: 1,
+// };
 
-console.log(buildFrequencyBuckets(frequencies));
+// console.log(buildFrequencyBuckets(frequencies));
+
+// /**
+//  * @param {string} word
+//  * @return {number[]}
+//  */
+// function letterCounts(word) {
+//   // Step 1: Create an array of 26 zeros
+//   const counts = Array(26).fill(0);
+
+//   // Step 2: Loop through each character of the word
+
+//   for (let i = 0; i < word.length; i++) {
+//     const letter = word[i];
+
+//     // Step 3: Find the array index
+//     const index = letter.charCodeAt(0) - "a".charCodeAt(0);
+
+//     // Increase the count
+//     counts[index]++;
+//   }
+
+//   return counts;
+// }
+
+// console.log(letterCounts("tea"));
