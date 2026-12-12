@@ -4,7 +4,7 @@
 
 ## Arrays (শেষ) · Objects · Hashing (Map & Set) ★★
 
-**Progress (৬ ডিসে):** W3 D1–D4 সম্পন্ন; W3 D5 চলছে (branch `october/week-3-day-5`)। D5-এ sorted-letter group key concept ও ছোট coding prompt শুরু হয়েছে। এরপর frequency buckets, তারপর H5 Group Anagrams ও H6 Top K Frequent Elements; আগে করা exact problem repeat হবে না, H7 optional বাদ।
+**Progress (১২ ডিসে):** W3 D1–D4 সম্পন্ন; W3 D5 চলছে (branch `october/week-3-day-5`)। P13.6 sorted/count signature, P13.7 frequency buckets complete; H5 LC 49 code reviewed (submission status unconfirmed), H6 LC 347 bucket solution ও submission complete। H7 optional বাদ; আগে করা exact problem repeat হবে না।
 
 **সপ্তাহের লক্ষ্য:**
 1. "আমি হাতে কী মনে রাখছিলাম?" → সেটাই variable — এই চিন্তা দিয়ে Kadane, Product Except Self-এর মতো classic problem নিজে বের করা।
@@ -116,15 +116,15 @@ console.log("toString" in {}, Object.hasOwn({}, "toString"));
 
 ---
 
-## Day 5 — শুক্র, ২৩ অক্টোবর — Hashing ২: Grouping · Top K ★ (চলছে, ৬ ডিসে)
+## Day 5 — শুক্র, ২৩ অক্টোবর — Hashing ২: Grouping · Top K ★ (চলছে, ১২ ডিসে)
 
 **শিখবে:**
 - **Grouping key ডিজাইন:** একই group-এর সবার জন্য একই key কীভাবে বানাব? (anagram → sorted string, বা ২৬-count-এর string)
 - **Bucket কৌশল:** frequency ১..n-এর মধ্যে → index = frequency, এমন array-তে রাখো → sort ছাড়া top K।
 
 **Problems:**
-- [ ] ★ **H5 Group Anagrams** — `["eat","tea","tan","ate","nat","bat"]`। key: (ক) sorted শব্দ — O(n · k log k) (খ) count-signature — O(n · k)। টেবিল। `D`
-- [ ] ★ **H6 Top K Frequent Elements** — (ক) count + sort — O(n log n) (খ) **bucket** — O(n)। (heap দিয়ে আবার করবে W9-এ) `D`
+- [x] ★ **H5 Group Anagrams** — sorted-key solution ও complexity review complete; LeetCode submission confirmation বাকি।
+- [x] ★ **H6 Top K Frequent Elements** — bucket solution code ও LeetCode submission complete (১২ ডিসে); (ক) count + sort — O(n log n) (খ) **bucket** — O(n)। (heap দিয়ে আবার করবে W9-এ) `D`
 - [ ] ○ **H7 Word Pattern** — `"abba"`, `"dog cat cat dog"` → true। (Isomorphic-এর আত্মীয়) `B`
 
 **বলো:** *"Anagrams share the same character counts, so I build a key from the counts and group words under that key in a map."*

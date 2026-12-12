@@ -4,7 +4,7 @@
 > Progress (কোথায় আছি, কত ★, re-solve-এর তারিখ) → `TRACKER.md`। এখানে শুধু **কী শিখলাম, কোন নিয়ম, কোন ফাঁদ**।
 > Re-solve বা interview-এর আগে শুধু এই file পড়লেই পুরো মনে পড়বে।
 
-**শেষ update:** ৬ ডিসেম্বর ২০২৬ · W3 D4 সম্পন্ন; W3 D5 চলছে
+**শেষ update:** ১২ ডিসেম্বর ২০২৬ · W3 D4 সম্পন্ন; W3 D5 চলছে
 
 ---
 
@@ -335,8 +335,11 @@ Hint লাগলে: `W1 D4 checkPassword — Hint 2` (একবারে এ�
 - **No-repeat/optional:** Set unique/duplicate, LC 217, LC 349, Map frequency আগেই হয়েছে; পুনরায় নয়। H4 Jewels and Stones optional বাদ। Day 4 user নির্দেশে complete।
 - **পরের ধাপ:** W3 D5 — Topic 13 Hashing 2: Grouping · Top K।
 
-### Topic 13 — Hashing 2 · W3 D5 (চলছে, ৬ ডিসে)
+### Topic 13 — Hashing 2 · W3 D5 (চলছে, ১২ ডিসে)
 
-- **শেখার ক্রম:** P13.6 Group Key — sorted-string ও character-count signature; P13.7 Frequency Buckets — frequency-কে bucket index হিসেবে ব্যবহার।
-- **Practice:** H5 LC 49 Group Anagrams; H6 LC 347 Top K Frequent Elements (count + sort বনাম bucket, target O(n))। দুটোর আগে concept ও ছোট guided walkthrough, তারপর full LeetCode-format prompt; আগে solution দেওয়া হবে না।
+- **P13.6 Group Key:** sorted-letter signature (`makeAnagramKey`) নিজে লিখেছে; complexity `O(k log k)` time, `O(k)` space। ২৬-letter count signature (`letterCounts`) নিজে লিখেছে; time `O(k)`, fixed 26 slots হওয়ায় auxiliary space `O(1)`।
+- **P13.7 Frequency Buckets:** `buildFrequencyBuckets` নিজে লিখেছে। সাধারণ bound `O(u + F)` time/space (u = unique item count, F = max frequency); frequency input যদি `F ≤ n` নিশ্চিত করে, তাহলে `O(n)`। Top K-তে `F ≤ n`, তাই bucket approach `O(n)` time ও `O(n)` space।
+- **H5 LC 49 Group Anagrams:** sorted-key Map solution নিজে লিখেছে ও review হয়েছে; LeetCode submission এখনো user-confirmed নয়। Time `O(N · K log K)`, output সহ space `O(N · K)`।
+- **H6 LC 347 Top K Frequent Elements:** frequency Map + buckets + descending collection solution নিজে লিখেছে এবং LeetCode submission নিশ্চিত (১২ ডিসে)। Time `O(n)`, space `O(n)`।
 - **Optional বাদ:** H7 LC 290 Word Pattern। আগে সম্পন্ন exact problem পুনরায় নয়।
+- **পরের কাজ:** LC 49 submission-এর অবস্থা নিশ্চিত করা; তারপর Day 5 completion নথিভুক্ত করা।

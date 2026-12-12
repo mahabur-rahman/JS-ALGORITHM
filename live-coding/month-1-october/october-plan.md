@@ -1951,9 +1951,9 @@ Example 2: Input: nums1 = [4,9,5], nums2 = [9,4,9,8,4]   Output: [9,4]
 
 ---
 
-## Day 19 · W3 D5 · শুক্র ২৩ অক্টো — Topic 13: Hashing ২ — Grouping · Top K ★ 🟡 চলছে (৬ ডিসে; branch `october/week-3-day-5`)
+## Day 19 · W3 D5 · শুক্র ২৩ অক্টো — Topic 13: Hashing ২ — Grouping · Top K ★ 🟡 চলছে (১২ ডিসে; branch `october/week-3-day-5`)
 
-**পথ:** আগে Group key (sorted string ও character-count signature), তারপর frequency bucket। এরপর H5 Group Anagrams এবং H6 Top K Frequent Elements—প্রতিটির আগে সংশ্লিষ্ট concept, ছোট walkthrough, তারপর LeetCode-এর সম্পূর্ণ problem statement; solution আগে থেকে দেওয়া হবে না। H7 optional, আপাতত বাদ।
+**Progress (১২ ডিসে):** P13.6 sorted ও count signature, P13.7 frequency buckets complete। H5 LC 49 code reviewed; submission status unconfirmed। H6 LC 347 bucket code, complexity ও submission complete। H7 optional বাদ.
 
 **🧠 এই topic-এ কীভাবে ভাবব:**
 - **Grouping key ডিজাইন:** একই group-এর সবার জন্য **একই key** কীভাবে বানাব? (anagram → sorted শব্দ, বা ২৬-count-এর string)
@@ -1962,15 +1962,15 @@ Example 2: Input: nums1 = [4,9,5], nums2 = [9,4,9,8,4]   Output: [9,4]
 
 ### 📘 Concept phases + ছোট problem
 
-**Phase 13.6 — Group key বানানো** ⬜
-- **P13.6 · Anagram Key** 🟢 ⬜ — **EN:** Make the same key for `"eat"`, `"tea"`, `"ate"` two ways: sorted letters (`"aet"`) and a 26-count string. **বাংলা:** কোন key একই group-এর সবার জন্য একই হয়?
+**Phase 13.6 — Group key বানানো** ✅
+- **P13.6 · Anagram Key** 🟢 ✅ — sorted letters ও ২৬-letter count signature code/demo সহ complete।
 
-**Phase 13.7 — Bucket কৌশল** ⬜
-- **P13.7 · Frequency Buckets** 🟢 ⬜ — 🌍 শব্দগুলো "কতবার এসেছে" অনুযায়ী তাকে সাজানো। **EN:** For counts `{1:3, 2:2, 3:1}`, build `buckets[freq] = [values]`. → `[[], [3], [2], [1]]`
+**Phase 13.7 — Bucket কৌশল** ✅
+- **P13.7 · Frequency Buckets** 🟢 ✅ — frequency অনুযায়ী bucket code complete; সাধারণ bound `O(u + F)`, Top K constraints-এ `F ≤ n`, তাই `O(n)`।
 
 ### ★ মূল problem
 
-#### ★ H5 · 49. Group Anagrams 🟡 Medium ⬜
+#### ★ H5 · 49. Group Anagrams 🟡 Medium ✅ Code reviewed; submission confirmation pending
 🔗 [LC 49](https://leetcode.com/problems/group-anagrams/) (হুবহু)
 🌍 **Real-life:** শব্দ-খেলার app-এ একই অক্ষরের শব্দগুলো এক দলে।
 
@@ -1989,7 +1989,7 @@ Example 3: Input: strs = ["a"]   Output: [["a"]]
 **🧠 ভাবনা:** Hashing-এর ৪ প্রশ্নের কোনটা? ("একই বৈশিষ্ট্যের সবাই কারা?" → Map key → list)
 **⏱️ লক্ষ্য:** Time O(n · k) · Space O(n · k)
 
-#### ★ H6 · 347. Top K Frequent Elements 🟡 Medium ⬜
+#### ★ H6 · 347. Top K Frequent Elements 🟡 Medium ✅ Code + LeetCode submission (১২ ডিসে)
 🔗 [LC 347](https://leetcode.com/problems/top-k-frequent-elements/) (হুবহু)
 🌍 **Real-life:** "trending" — সবচেয়ে বেশি search হওয়া k-টা শব্দ।
 
