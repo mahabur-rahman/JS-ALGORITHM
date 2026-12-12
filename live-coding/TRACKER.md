@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| **বর্তমান দিন** | W3 D5 — Topic 13: Hashing 2 চলছে (১২ ডিসে); W3 D1–D4 সম্পন্ন |
-| **পরের কাজ** | H5 LC 49-এর submission status নিশ্চিত; H6 LC 347 code, complexity ও submission সম্পন্ন। |
-| **বর্তমান branch** | `october/week-3-day-5` |
+| **বর্তমান দিন** | W3 D5 — H5 LC 49 submission status pending; W3 D1–D4 সম্পন্ন। W3 D6 plan প্রস্তুত, lesson শুরু হয়নি। |
+| **পরের কাজ** | H5 LC 49 submission status নিশ্চিত; তারপর D5 close করে D6 concepts শুরু। H6 LC 347 সম্পন্ন। |
+| **বর্তমান branch** | `october/week-3-day-6` (D6 planning; D5 status pending) |
 | **পিছিয়ে আছি?** | W3 D5 চলছে ১২ ডিসে; calendar date ছিল ২৩ অক্টো। |
 | **শেষ পাস করা Gate** | ✅ Topic 1 Variables & Memory (৬ অক্টো) · ✅ Topic 2 Data Types (৭ অক্টো) · ✅ Topic 3 Operators & Coercion (৮ অক্টো) · ✅ Topic 4 Conditions (৯ অক্টো) · ✅ Topic 5 Loops (১৮ অক্টো) · ✅ Topic 6 Functions (১৮ অক্টো) · ✅ Topic 7 Numbers & Math (২১ অক্টো) · ✅ Topic 8 Basic Problem Solving (২৪ অক্টো) · ✅ Topic 9 Big-O (২৯ অক্টো) · ✅ Topic 10 Strings (৫ নভে) · ✅ Topic 11 Arrays (১৭ নভে) · ✅ Topic 12 Objects (২৫ নভে, user-confirmed) |
 | **★ শেষ (মোট)** | 31 |

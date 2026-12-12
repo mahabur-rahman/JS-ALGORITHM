@@ -4,7 +4,7 @@
 
 ## Arrays (শেষ) · Objects · Hashing (Map & Set) ★★
 
-**Progress (১২ ডিসে):** W3 D1–D4 সম্পন্ন; W3 D5 চলছে (branch `october/week-3-day-5`)। P13.6 sorted/count signature, P13.7 frequency buckets complete; H5 LC 49 code reviewed (submission status unconfirmed), H6 LC 347 bucket solution ও submission complete। H7 optional বাদ; আগে করা exact problem repeat হবে না।
+**Progress (১২ ডিসে):** W3 D1–D4 সম্পন্ন। D5-এর P13.6/P13.7 ও H6 LC 347 code, complexity, submission complete; H5 LC 49 code reviewed, submission status unconfirmed। D6-এর plan ও practice file প্রস্তুত, lesson এখনো শুরু হয়নি। H7/H10 optional বাদ; আগে করা exact problem repeat হবে না।
 
 **সপ্তাহের লক্ষ্য:**
 1. "আমি হাতে কী মনে রাখছিলাম?" → সেটাই variable — এই চিন্তা দিয়ে Kadane, Product Except Self-এর মতো classic problem নিজে বের করা।
@@ -131,7 +131,11 @@ console.log("toString" in {}, Object.hasOwn({}, "toString"));
 
 ---
 
-## Day 6 — শনি, ২৪ অক্টোবর — Hashing ৩: Set-এর চতুর ব্যবহার ★
+## Day 6 — শনি, ২৪ অক্টোবর — Hashing ৩: Set-এর চতুর ব্যবহার ★ (পরিকল্পনা প্রস্তুত, এখনো শুরু হয়নি; ১২ ডিসে)
+
+**Branch/file:** `october/week-3-day-6` · `live-coding/practice/october/week-3/day-6.js`
+
+**শেখার ক্রম:** (১) Set দিয়ে sequence start শনাক্ত করে duplicate-free membership check; (২) row/column/box-এর জন্য আলাদা Set ও composite key, box index সূত্র; (৩) H8 Longest Consecutive Sequence; (৪) H9 Valid Sudoku। প্রতিটি problem-এর আগে concept + ছোট example, তারপর LeetCode-format prompt; আগে solution নয়। Cycle detection/H10 Happy Number optional, বাদ। Day 5-এর H5 submission status এখনো অমীমাংসিত—ওটি clear না হওয়া পর্যন্ত D6 শেখা শুরু হবে না।
 
 **শিখবে:**
 - **"ধারা কোথায় শুরু" চিন্তা:** `x - 1` না থাকলে x একটা ধারার শুরু — শুধু সেখান থেকে গোনো → O(n)।
@@ -140,7 +144,7 @@ console.log("toString" in {}, Object.hasOwn({}, "toString"));
 **Problems:**
 - [ ] ★ **H8 Longest Consecutive Sequence** — `[100,4,200,1,3,2]` → 4। sort দিয়ে O(n log n) আগে, তারপর Set দিয়ে O(n)। **কেন ভেতরের while সত্ত্বেও O(n)?** (`03-complexity-guide` অংশ ২(খ)) `D`
 - [ ] ★ **H9 Valid Sudoku** — ৯×৯ board বৈধ কিনা (শুধু যা ভরা আছে)। box index = ? (`Math.floor(r / 3) * 3 + Math.floor(c / 3)`) — নিজে বের করো কেন। `D`
-- [ ] ○ **H10 Happy Number** — চক্র ধরা Set দিয়ে। `B`
+- [ ] ○ **H10 Happy Number** — চক্র ধরা Set দিয়ে। `B` ⏭️ Optional বাদ
 
 **বলো:** *"I only start counting from numbers that begin a sequence, meaning x - 1 isn't in the set. That way each number is visited at most twice, so the total is O(n)."*
 

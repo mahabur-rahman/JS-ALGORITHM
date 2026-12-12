@@ -4,7 +4,7 @@
 > Progress (কোথায় আছি, কত ★, re-solve-এর তারিখ) → `TRACKER.md`। এখানে শুধু **কী শিখলাম, কোন নিয়ম, কোন ফাঁদ**।
 > Re-solve বা interview-এর আগে শুধু এই file পড়লেই পুরো মনে পড়বে।
 
-**শেষ update:** ১২ ডিসেম্বর ২০২৬ · W3 D4 সম্পন্ন; W3 D5 চলছে
+**শেষ update:** ১২ ডিসেম্বর ২০২৬ · W3 D5-এ H5 submission confirmation pending; W3 D6-এর plan প্রস্তুত, lesson শুরু হয়নি
 
 ---
 
@@ -342,4 +342,11 @@ Hint লাগলে: `W1 D4 checkPassword — Hint 2` (একবারে এ�
 - **H5 LC 49 Group Anagrams:** sorted-key Map solution নিজে লিখেছে ও review হয়েছে; LeetCode submission এখনো user-confirmed নয়। Time `O(N · K log K)`, output সহ space `O(N · K)`।
 - **H6 LC 347 Top K Frequent Elements:** frequency Map + buckets + descending collection solution নিজে লিখেছে এবং LeetCode submission নিশ্চিত (১২ ডিসে)। Time `O(n)`, space `O(n)`।
 - **Optional বাদ:** H7 LC 290 Word Pattern। আগে সম্পন্ন exact problem পুনরায় নয়।
-- **পরের কাজ:** LC 49 submission-এর অবস্থা নিশ্চিত করা; তারপর Day 5 completion নথিভুক্ত করা।
+- **পরের কাজ:** LC 49 submission-এর অবস্থা নিশ্চিত করা; তারপর Day 5 completion নথিভুক্ত করা। W3 D6-এর plan আগেভাগে প্রস্তুত, lesson এখনো শুরু হয়নি।
+
+### Topic 13 — Hashing 3 · W3 D6 (পরিকল্পনা প্রস্তুত, lesson শুরু হয়নি)
+
+- **P13.8 Sequence Starts:** Set membership দিয়ে শুধু `x - 1` না থাকা number থেকে sequence গোনা; এতে duplicate input থাকলেও শুরু চেনা যায়, এবং H8-এ inner `while`-এর aggregate O(n) reasoning শেখা হবে।
+- **P13.9 Composite keys / multiple Sets:** row, column, 3×3 box validity আলাদা track; box index `Math.floor(r / 3) * 3 + Math.floor(c / 3)` কেন কাজ করে trace করা।
+- **Practice problems:** H8 LC 128 Longest Consecutive Sequence; H9 LC 36 Valid Sudoku। প্রতিটির আগে concept ও ছোট custom prompt, পরে LeetCode-format problem; solution আগে নয়।
+- **Optional বাদ:** P13.10 cycle detection ও H10 LC 202 Happy Number। আগের duplicate/Set problems পুনরায় নয়; D6-তে নতুন Set applications শেখা হবে।
