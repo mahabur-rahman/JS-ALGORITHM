@@ -2016,7 +2016,11 @@ Example 2: Input: nums = [1], k = 1             Output: [1]
 
 ---
 
-## Day 20 · W3 D6 · শনি ২৪ অক্টো — Topic 13: Hashing ৩ — Set-এর চতুর ব্যবহার ★ ⬜
+## Day 20 · W3 D6 · শনি ২৪ অক্টো — Topic 13: Hashing ৩ — Set-এর চতুর ব্যবহার ★ ⬜ (পরিকল্পনা প্রস্তুত, এখনো শুরু হয়নি; ১২ ডিসে)
+
+**Branch/file:** `october/week-3-day-6` · `live-coding/practice/october/week-3/day-6.js`। Day 5-এর H5 submission status নিশ্চিত হলে এই দিনের lesson শুরু হবে.
+
+**শেখার ক্রম:** sequence start ও membership Set → row/column/box-এর multiple Set/composite key → H8 Longest Consecutive Sequence → H9 Valid Sudoku। প্রতিটি problem-এর আগে concept ও ছোট walkthrough; solution আগে থেকে দেওয়া হবে না। Cycle detection/H10 optional বাদ.
 
 **🧠 এই topic-এ কীভাবে ভাবব:**
 - **"ধারা কোথায় শুরু":** `x - 1` না থাকলে x একটা ধারার শুরু — শুধু সেখান থেকে গোনো।
@@ -2031,8 +2035,8 @@ Example 2: Input: nums = [1], k = 1             Output: [1]
 **Phase 13.9 — String key দিয়ে একাধিক নিয়ম** ⬜
 - **P13.9 · Box Index** 🟢 ⬜ — **EN:** For a 9×9 grid, compute the 3×3 box number of `(r, c)` = `Math.floor(r / 3) * 3 + Math.floor(c / 3)`. `(4, 7)` → `5`. **বাংলা:** সূত্রটা কেন কাজ করে — কাগজে আঁকো।
 
-**Phase 13.10 — চক্র ধরা** ⬜
-- **P13.10 · Repeat State** 🟢 ⬜ — **EN:** Starting at 4, repeatedly replace n with the sum of squares of its digits. Stop when you see a number again. Print the sequence. → `4 16 37 58 89 145 42 20 4`
+**Phase 13.10 — চক্র ধরা** ⏭️ Optional বাদ
+- **P13.10 · Repeat State** 🟢 ⏭️ — H10 Happy Number optional হওয়ায় এই concept practice-ও আপাতত বাদ।
 
 ### ★ মূল problem
 
@@ -2080,7 +2084,7 @@ Explanation: There are two 8's in the top-left 3x3 sub-box.
 **🧠 ভাবনা:** ৩ ধরনের নিয়ম → ৩ ধরনের Set। box নম্বর P13.9-এর সূত্র।
 **⏱️ লক্ষ্য:** Time O(81) = O(1) · Space O(1)
 
-#### ○ H10 · 202. Happy Number 🟢 ⬜
+#### ○ H10 · 202. Happy Number 🟢 ⏭️ Optional বাদ (user preference)
 🔗 [LC 202](https://leetcode.com/problems/happy-number/) (হুবহু)
 🌍 সংখ্যার খেলা — শেষে ১-এ পৌঁছায়, নাকি চিরকাল ঘোরে?
 **EN:** Replace `n` by the sum of the squares of its digits repeatedly; return `true` if it reaches 1, `false` if it loops forever. `19` → `true` (1+81=82 → 68 → 100 → 1); `2` → `false`.
